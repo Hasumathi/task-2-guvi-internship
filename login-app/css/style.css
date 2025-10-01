@@ -1,0 +1,37 @@
+/* Add this to the top of your existing style.css file */
+body {
+    /* Existing styles */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+
+    /* New dynamic background animation */
+    background: linear-gradient(270deg, #a8c0ff, #3f2b96, #2980b9);
+    background-size: 600% 600%;
+    animation: gradientAnimation 15s ease infinite;
+}
+/* Card and form styling */
+.card {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    max-width: 600px; /* Increased from 450px */
+    width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Rest of your existing CSS code */
+/* Card, form, and button styling */
+/* ... */
